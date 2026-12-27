@@ -1,0 +1,15 @@
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.pfx
+id_rsa*
+*.sql
+*.sqlite
+node_modules/
+vendor/
+.venv/
+venv/
+__pycache__/
+/uploads/
